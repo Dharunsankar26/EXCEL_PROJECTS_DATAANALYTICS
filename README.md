@@ -1,3 +1,3 @@
 # EXCEL_PROJECTS_DATAANALYTICS
-MY PROJECT DEMONSTRATING MY EXCEL SKILLS
-in this project i showcasing my excel skills 
+MY PROJECT DEMONSTRATING MY EXCEL SKILLS.
+In this project i showcasing my excel skills 
