@@ -1,6 +1,6 @@
 # Excel Salary Dashboard
+https://github.com/user-attachments/assets/b024ee92-960d-408b-ac6a-5e1fce2dc511
 
-![1_Salary_Dashboard.png](/0_Resources/Images/1_Salary_Dashboard_Final_Dashboard.gif)
 
 ## Introduction
 
