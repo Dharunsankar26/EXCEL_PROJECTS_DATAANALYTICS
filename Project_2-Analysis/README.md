@@ -50,22 +50,25 @@ It includes detailed information on:
 - Then, I transformed each query by changing column types, removing unnecessary columns, cleaning text to eliminate specific words, and trimming excess whitespace.
     - 📊 data_jobs_all
 
-        ![2_Project_Analysis_Screenshot1.png](/0_Resources/Images/2_Project_Analysis_Screenshot1.png)
+        <img width="291" height="370" alt="image" src="https://github.com/user-attachments/assets/2cbc3f13-eb50-4b52-ae61-0c607551d3a0" />
 
     - 🛠️ data_job_skills
 
-        ![2_Project_Analysis_Screenshot2.png](/0_Resources/Images/2_Project_Analysis_Screenshot2.png)
+        <img width="288" height="399" alt="image" src="https://github.com/user-attachments/assets/a3c599f7-8fee-4064-83db-c99e3d4a78da" />
+
 
 #### 🔗 Load
 
 - Finally, I loaded both transformed queries into the workbook, setting the foundation for my subsequent analysis.
     - 📊 data_jobs_all
 
-        ![2_Project_Analysis_Screenshot3.png](/0_Resources/Images/2_Project_Analysis_Screenshot3.png)
+       <img width="1906" height="701" alt="image" src="https://github.com/user-attachments/assets/0f293e4b-724e-4f5a-b9c4-62765d7f9683" />
+
 
     - 🛠️ data_job_skills
 
-        ![2_Project_Analysis_Screenshot4.png](/0_Resources/Images/2_Project_Analysis_Screenshot4.png)
+        <img width="1907" height="723" alt="image" src="https://github.com/user-attachments/assets/9678394b-e021-4d86-bc7a-6b5809cf2119" />
+
 
 ### 📊 Analysis
 
@@ -74,7 +77,8 @@ It includes detailed information on:
 - 📈 There is a positive correlation between the number of skills requested in job postings and the median salary, particularly in roles like Senior Data Engineer and Data Scientist.
 - 💼 Roles that require fewer skills, like Business Analyst, tend to offer lower salaries, suggesting that more specialized skill sets command higher market value.
 
-    ![2_Project_Analysis_Chart1.png](/0_Resources/Images/2_Project_Analysis_Chart1.png)
+    <img width="954" height="427" alt="image" src="https://github.com/user-attachments/assets/d08f3621-a249-49a8-84aa-822461e9af55" />
+
 
 #### 🤔 So What
 
@@ -110,7 +114,8 @@ It includes detailed information on:
 - 💼 Job roles like Senior Data Engineer and Data Scientist command higher median salaries both in the US and internationally, showcasing the global demand for high-level data expertise.
 - 💰 The salary disparity between US and Non-US roles is particularly notable in high-tech jobs, which might be influenced by the concentration of tech industries in the US.
 
-    ![2_Project_Analysis_Chart2.png](/0_Resources/Images/2_Project_Analysis_Chart2.png)
+   <img width="1358" height="442" alt="image" src="https://github.com/user-attachments/assets/f22dd71f-1062-4237-89b3-77ccc7b9a941" />
+
 
 #### **🤔 So What**
 
@@ -129,13 +134,13 @@ It includes detailed information on:
 
 - I created a relationship between my two tables using the `job_id` column.
 
-    ![2_Project_Analysis_Screenshot5.png](/0_Resources/Images/2_Project_Analysis_Screenshot5.png)
+   <img width="710" height="566" alt="image" src="https://github.com/user-attachments/assets/7990e436-8715-4b1e-893f-67c49e53e5bf" />
 
 #### 📃 Power Pivot Menu
 
 - The Power Pivot menu was used to refine my data model and makes it easy to create measures.
 
-    ![2_Project_Analysis_Screenshot6.png](/0_Resources/Images/2_Project_Analysis_Screenshot6.png)
+    <img width="1907" height="809" alt="image" src="https://github.com/user-attachments/assets/a693d581-5c0f-422d-90d5-1df6c3ecbb61" />
 
 ### 📊Analysis
 
@@ -144,7 +149,7 @@ It includes detailed information on:
 - 💻 SQL and Python dominate as top skills in data-related jobs, reflecting their foundational role in data processing and analysis.
 - ☁️ Emerging technologies like AWS and Azure also show significant presence, underlining the industry's shift towards cloud services and big data technologies.
 
-    ![2_Project_Analysis_Chart3.png](/0_Resources/Images/2_Project_Analysis_Chart3.png)
+    <img width="950" height="589" alt="image" src="https://github.com/user-attachments/assets/832e8b62-6717-4090-af27-0005528dc75f" />
 
 #### 🤔So What
 
@@ -168,7 +173,8 @@ It includes detailed information on:
 - 💰 Higher median salaries are associated with skills like Python, Oracle, and SQL, suggesting their critical role in high-paying tech jobs.
 - 📉 Skills like PowerPoint and Word have the lowest median salaries and likelihood, indicating less specialization and demand in high-salary sectors.
 
-    ![2_Project_Analysis_Chart4.png](/0_Resources/Images/2_Project_Analysis_Chart4.png)
+    <img width="1057" height="592" alt="image" src="https://github.com/user-attachments/assets/a5755655-5060-4d6b-92e6-5758df317e48" />
+
 
 ### 🤔So What
 
