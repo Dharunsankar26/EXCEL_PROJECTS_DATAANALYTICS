@@ -108,7 +108,8 @@ IF(
     - 🚫 Incorrect or inconsistent entries are prevented
     - 👥 Overall usability of the dashboard is enhanced
 
-<img src="/0_Resources/Images/1_Salary_Dashboard_Data_Validation.gif" width="425" height="400" alt="Salary Dashboard Data Validation">
+![Recording 2025-12-20 213943](https://github.com/user-attachments/assets/0fd6c12b-45e2-44bc-8875-c196d5b1043e)
+
 
 ## Conclusion
 
