@@ -71,12 +71,14 @@ IF(
 - **🔢 Formula Purpose:** This formula populates the table below, returning the median salary based on job title, country, and type specified.
 
 🍽️ Background Table
+
 <img width="331" height="275" alt="image" src="https://github.com/user-attachments/assets/84d4be7c-cf27-4e75-8e87-fee82b418906" />
+
 
 
 📉 Dashboard Implementation
 
-<img src="/0_Resources/Images/1_Salary_Dashboard_Job_Title.png" width="400" height="500" alt="Salary Dashboard Title">
+<img width="639" height="646" alt="image" src="https://github.com/user-attachments/assets/8b88bc99-7b01-4167-a91f-d3e8e1d8b3ac" />
 
 #### ⏰ Count of Job Schedule Type
 
@@ -89,11 +91,13 @@ IF(
 
 🍽️ Background Table
 
-![1_Salary_Dashboard_Type.png](/0_Resources/Images/1_Salary_Dashboard_Screenshot2.png)
+<img width="246" height="145" alt="image" src="https://github.com/user-attachments/assets/9d9ab8a8-b876-4528-b899-a15ac71727f4" />
+
 
 📉 Dashboard Implementation:
 
-<img src="/0_Resources/Images/1_Salary_Dashboard_Type.png" width="350" height="500" alt="Salary Dashboard Type">
+<img width="881" height="627" alt="image" src="https://github.com/user-attachments/assets/e619dbaf-2d09-48f7-9294-b5e446c33deb" />
+
 
 ### ❎ Data Validation
 
